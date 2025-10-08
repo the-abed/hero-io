@@ -22,7 +22,7 @@ const Navbar = () => {
       <li><NavLink to="/installation">Installation </NavLink></li>
       </ul>
     </div>
-    <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
+    <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10 hidden md:block lg:block' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
   </div>
   <div className="navbar-center ">
       <ul className="menu menu-horizontal px-1 font-semibold hidden lg:flex">
