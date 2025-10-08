@@ -1,0 +1,254 @@
+[
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2972/2972109.png",
+    "title": "TaskMaster",
+    "companyName": "Productive Labs",
+    "id": 1,
+    "description": "A modern to-do and task management app with cloud sync and reminders.",
+    "size": 52,
+    "reviews": 12450,
+    "ratingAvg": 4.6,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 610 },
+      { "name": "3 star", "count": 980 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 7340 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2965/2965567.png",
+    "title": "FitLife",
+    "companyName": "Wellness Co.",
+    "id": 2,
+    "description": "Track your workouts, meals, and progress with smart analytics.",
+    "size": 85,
+    "reviews": 9870,
+    "ratingAvg": 4.4,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1150 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 4800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/854/854878.png",
+    "title": "TravelMate",
+    "companyName": "GlobeTrek Inc.",
+    "id": 3,
+    "description": "Discover destinations, book flights, and manage itineraries easily.",
+    "size": 68,
+    "reviews": 15820,
+    "ratingAvg": 4.7,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 9920 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/685/685655.png",
+    "title": "PhotoSnap",
+    "companyName": "Pixel Arts",
+    "id": 4,
+    "description": "A powerful photo editor with filters, stickers, and AI enhancements.",
+    "size": 104,
+    "reviews": 21300,
+    "ratingAvg": 4.2,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1900 },
+      { "name": "3 star", "count": 3600 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 11100 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3075/3075977.png",
+    "title": "FoodieHub",
+    "companyName": "Delish Tech",
+    "id": 5,
+    "description": "Order food from your favorite restaurants and get doorstep delivery.",
+    "size": 76,
+    "reviews": 18500,
+    "ratingAvg": 4.3,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 5100 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1687/1687744.png",
+    "title": "Mindful",
+    "companyName": "CalmSpace",
+    "id": 6,
+    "description": "Meditation, relaxation sounds, and breathing exercises for stress relief.",
+    "size": 60,
+    "reviews": 11200,
+    "ratingAvg": 4.8,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 7550 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/869/869636.png",
+    "title": "ShopSmart",
+    "companyName": "RetailerX",
+    "id": 7,
+    "description": "Compare prices, find deals, and shop from thousands of stores.",
+    "size": 92,
+    "reviews": 14200,
+    "ratingAvg": 4.1,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 3700 },
+      { "name": "5 star", "count": 4900 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "title": "LearnEasy",
+    "companyName": "Edutech Global",
+    "id": 8,
+    "description": "Online courses, tutorials, and practice tests to upskill yourself.",
+    "size": 110,
+    "reviews": 17600,
+    "ratingAvg": 4.5,
+    "downloads": 670000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 8800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2087/2087819.png",
+    "title": "NewsWave",
+    "companyName": "MediaCore",
+    "id": 9,
+    "description": "Get breaking news, live updates, and personalized stories in one place.",
+    "size": 48,
+    "reviews": 9500,
+    "ratingAvg": 4.0,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 2900 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1946/1946554.png",
+    "title": "RideOn",
+    "companyName": "Urban Mobility",
+    "id": 10,
+    "description": "Book cabs, bikes, or carpool rides instantly at affordable prices.",
+    "size": 70,
+    "reviews": 22100,
+    "ratingAvg": 4.2,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 1400 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 3800 },
+      { "name": "4 star", "count": 6400 },
+      { "name": "5 star", "count": 10500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/727/727245.png",
+    "title": "Musicify",
+    "companyName": "Harmony Studios",
+    "id": 11,
+    "description": "Stream unlimited songs, create playlists, and enjoy offline music.",
+    "size": 95,
+    "reviews": 30100,
+    "ratingAvg": 4.6,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 2100 },
+      { "name": "3 star", "count": 4900 },
+      { "name": "4 star", "count": 8300 },
+      { "name": "5 star", "count": 13000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3524/3524636.png",
+    "title": "BudgetBuddy",
+    "companyName": "FinTrack",
+    "id": 12,
+    "description": "Manage expenses, set savings goals, and track your finances easily.",
+    "size": 58,
+    "reviews": 8600,
+    "ratingAvg": 4.3,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 3800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/686/686589.png",
+    "title": "GameHub",
+    "companyName": "NextGen Games",
+    "id": 13,
+    "description": "Play casual and competitive games online with friends and players worldwide.",
+    "size": 150,
+    "reviews": 27600,
+    "ratingAvg": 4.5,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 1900 },
+      { "name": "2 star", "count": 2400 },
+      { "name": "3 star", "count": 4600 },
+      { "name": "4 star", "count": 6900 },
+      { "name": "5 star", "count": 11800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3063/3063176.png",
+    "title": "DocuScan",
+    "companyName": "SmartDocs",
+    "id": 14,
+    "description": "Scan documents, convert to PDF, and share securely on the go.",
+    "size": 40,
+    "reviews": 6500,
+    "ratingAvg": 4.2,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 2300 }
+    ]
+  }
+]
