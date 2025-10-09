@@ -6,6 +6,7 @@ import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import Root from "../Layout/Root";
 import AppDetails from "../Pages/AppDetails";
+import AppsCard from "../Components/AppsCard";
 
 const router = createBrowserRouter([
   {

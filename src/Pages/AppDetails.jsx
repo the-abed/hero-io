@@ -16,10 +16,10 @@ const AppDetails = () => {
           <AppDetailsCard key={appDetails.id} appDetails={appDetails}></AppDetailsCard>
           <hr className='text-gray-300 my-10' />
            <RatingChart key={appDetails.downloads} appDetails={appDetails}></RatingChart>
-          <div>
+          <div className='p-2 md:px-0 lg:px-0'>
             <h1 className='text-2xl font-semibold my-3'>Description</h1>
              <p className='text-gray-400 '>
-            {description}
+            {description}                                              
            </p>
           </div>
         </div>

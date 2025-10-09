@@ -4,6 +4,7 @@ import useApps from '../Hooks/useApps';
 import LoaderSpinner from '../Components/LoaderSpinner';
 import AppsCard from '../Components/AppsCard';
 import { NavLink } from 'react-router';
+import { IoMdTrendingUp } from 'react-icons/io';
 
 const Home = () => {
     const [apps,loading] = useApps()
@@ -14,13 +15,13 @@ const Home = () => {
             <div>
                 <Banner></Banner>
             </div>
-            <div>
-                <h1 className='text-3xl font-bold text-center mt-6 '>Trending Apps</h1>
+            <div className='p-3'> 
+                <h1 className='flex items-center justify-center text-3xl font-bold text-center mt-6 '>Trending Apps  <span className='-rotate-10 ml-3 text-[#9F62F2]'><IoMdTrendingUp /></span></h1>
                 <p className='text-gray-500 text-center my-4'>Explore All Trending Apps on the Market developed by us</p>
             </div>
             {
                 loading ? (<div><LoaderSpinner></LoaderSpinner></div> ) : (
-                    <div className='max-w-[1400px] grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mx-auto'>
+                    <div className='p-4 max-w-[1400px] grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mx-auto'>
                         {
                           application.map(app => <AppsCard key={app.id} app={app}></AppsCard>)
                         }

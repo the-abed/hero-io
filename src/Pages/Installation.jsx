@@ -34,23 +34,23 @@ const Installation = () => {
     }
 
     return (
-        <div className='max-w-[1400px] mx-auto my-8'>
+        <div className='max-w-[1400px] mx-auto my-8 p-4'>
 
             <div>
-             <h2 className='text-5xl font-bold text-center'>Your Installed Apps {installed.length} </h2>
+             <h2 className='text-3xl md:text-5xl font-bold text-center'>Your Installed Apps ({installed.length}) </h2>
              <p className='text-center text-gray-400 my-3'>Explore All Trending Apps on the Market developed by us</p>
 
             <div className='flex justify-between'>
                 <h2 className='text-2xl font-semibold'>{installed.length} Apps Found</h2>
                 <label className='form-control w-fit max-w-xs'>
           <select
-            className='select select-bordered'
+            className='select border-none'
             value={sort}
             onChange={e => setSort(e.target.value)}
           >
             <option value='none'>Sort by downloads</option>
             <option value='download-asc'>Low-&gt;High </option>
-            <option value='download-desc'>High-&gt;Low</option>
+            <option value='download-desc'>High-&gt;Low</option>                                                                          
             
           </select>
         </label>

@@ -2,6 +2,9 @@ import React from 'react';
 import { NavLink } from 'react-router';
 import { FaGithub } from "react-icons/fa";
 import logoPng from "../assets/logo.png"
+import { IoHomeOutline } from 'react-icons/io5';
+import { GrAppsRounded } from 'react-icons/gr';
+import { MdInstallDesktop } from 'react-icons/md';
 
 const Navbar = () => {
     return (
@@ -15,22 +18,22 @@ const Navbar = () => {
       <ul
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-          <li><NavLink to="/">Home</NavLink></li>
+           <li><NavLink to="/"><IoHomeOutline /> Home</NavLink></li>
       <li>
-        <NavLink to="/apps">Apps </NavLink>
+        <NavLink to="/apps"><GrAppsRounded /> Apps </NavLink>
       </li>
-      <li><NavLink to="/installation">My Installation</NavLink></li>
+      <li><NavLink to="/installation"><MdInstallDesktop /> My Installation </NavLink></li>
       </ul>
     </div>
     <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10 hidden md:block lg:block' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
   </div>
   <div className="navbar-center ">
       <ul className="menu menu-horizontal px-1 font-semibold hidden lg:flex">
-      <li><NavLink to="/">Home</NavLink></li>
+      <li><NavLink to="/"><IoHomeOutline /> Home</NavLink></li>
       <li>
-        <NavLink to="/apps">Apps </NavLink>
+        <NavLink to="/apps"><GrAppsRounded /> Apps </NavLink>
       </li>
-      <li><NavLink to="/installation">My Installation </NavLink></li>
+      <li><NavLink to="/installation"><MdInstallDesktop /> My Installation </NavLink></li>
     </ul>
   </div>
   <div className="navbar-end">

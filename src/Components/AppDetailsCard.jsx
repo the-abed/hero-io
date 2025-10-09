@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { FaStar } from 'react-icons/fa6';
 import { PiDownloadSimpleBold } from 'react-icons/pi';
 import reviewPng from "../assets/review.png"
@@ -11,6 +11,13 @@ const AppDetailsCard = ({appDetails}) => {
     const { title, category,companyName,reviews
 ,size, ratingAvg, image, downloads } = appDetails;
 const [install,setInstall] = useState(true)
+ useEffect(() => {
+    const existingList = JSON.parse(localStorage.getItem("install")) || [];
+    const alreadyInstalled = existingList.some(item => item.id === appDetails.id);
+    if (alreadyInstalled) {
+      setInstall(false); // disable button
+    }
+  }, [appDetails.id]);
 
  //   const handleAddToWishList = () => {
   //     const existingList = JSON.parse(localStorage.getItem('wishlist'))
@@ -25,7 +32,6 @@ const [install,setInstall] = useState(true)
   //     localStorage.setItem('wishlist', JSON.stringify(updatedList))
   //   }
 const handleInstall = () => {
-    setInstall(false)
   const existingList = JSON.parse(localStorage.getItem('install')) || [];
   const alreadyInstalled = existingList.some(item => item.id === appDetails.id);
 
@@ -35,6 +41,7 @@ const handleInstall = () => {
     const updatedList = [...existingList, appDetails];
     localStorage.setItem('install', JSON.stringify(updatedList));
     toast.success('App installed successfully!', { position: 'top-center' });
+    setInstall(false)
   }
 };
 
@@ -65,11 +72,15 @@ const handleInstall = () => {
                    
                 </div>
                <div className='flex justify-center md:justify-start'>
-                 <button
-             
-                 onClick={handleInstall} 
-                 disabled={!install}
-                  className='btn bg-[#00D390] text-white'> {install ?"Install Now" : "Installed" } ({size} MB)</button>
+                <button
+      onClick={handleInstall}
+      disabled={!install}
+      className={`btn text-white ${
+        install ? "bg-[#00D390] hover:bg-[#00b57c]" : "bg-[#00D390] cursor-not-allowed"
+      }`}
+    >
+      {install ? "Install Now" : "Installed"} ({size} MB)
+    </button>
                </div>
             </div>
             <ToastContainer></ToastContainer>
