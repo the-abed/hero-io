@@ -1,4 +1,9 @@
 .active{
-    color: rgb(83, 83, 224);
+    color: rgb(161, 83, 224);
     text-decoration: underline;
+    background-color: rgb(223, 212, 228);
+    font-weight: 600;
+}
+.active :hover{
+    background-color: rgb(226, 220, 228);
 }

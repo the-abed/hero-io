@@ -19,7 +19,7 @@ const Navbar = () => {
       <li>
         <NavLink to="/apps">Apps </NavLink>
       </li>
-      <li><NavLink to="/installation">Installation </NavLink></li>
+      <li><NavLink to="/installation">My Installation</NavLink></li>
       </ul>
     </div>
     <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10 hidden md:block lg:block' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
@@ -30,7 +30,7 @@ const Navbar = () => {
       <li>
         <NavLink to="/apps">Apps </NavLink>
       </li>
-      <li><NavLink to="/installation">Installation </NavLink></li>
+      <li><NavLink to="/installation">My Installation </NavLink></li>
     </ul>
   </div>
   <div className="navbar-end">

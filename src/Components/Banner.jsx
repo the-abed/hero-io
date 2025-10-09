@@ -44,7 +44,7 @@ const Banner = () => {
                     <div className='flex flex-col md:flex-row justify-center items-center my-5 gap-6 md:gap-40'>
                        {
                         data.map(info => 
-                             <div className='space-y-2'>
+                             <div key={info.value} className='space-y-2'>
                             <p className='text-gray-300 text-center'>{info.title}</p>
                         <h1 className='font-bold text-5xl text-white text-center'>{info.value}</h1>
                         <p className='text-gray-300 text-center'>{info.description}</p>
