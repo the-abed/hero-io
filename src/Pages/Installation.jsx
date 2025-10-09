@@ -42,7 +42,7 @@ const Installation = () => {
 
             <div className='flex justify-between'>
                 <h2 className='text-2xl font-semibold'>{installed.length} Apps Found</h2>
-                <label className='form-control w-full max-w-xs'>
+                <label className='form-control w-fit max-w-xs'>
           <select
             className='select select-bordered'
             value={sort}

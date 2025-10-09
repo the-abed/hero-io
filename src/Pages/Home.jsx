@@ -19,7 +19,7 @@ const Home = () => {
                 <p className='text-gray-500 text-center my-4'>Explore All Trending Apps on the Market developed by us</p>
             </div>
             {
-                loading ? (<LoaderSpinner></LoaderSpinner>) : (
+                loading ? (<div><LoaderSpinner></LoaderSpinner></div> ) : (
                     <div className='max-w-[1400px] grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mx-auto'>
                         {
                           application.map(app => <AppsCard key={app.id} app={app}></AppsCard>)

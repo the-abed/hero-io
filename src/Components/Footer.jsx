@@ -1,15 +1,24 @@
 import React from 'react';
+import logo from '../assets/logo.png'
 
 const Footer = () => {
     return (
         <div>
-             <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10 font-semibold">
-  <nav className="grid grid-flow-col gap-4">
-    <a className="link link-hover">About us</a>
-    <a className="link link-hover">Contact</a>
-    <a className="link link-hover">Jobs</a>
-    <a className="link link-hover">Press kit</a>
-  </nav>
+            <footer className="footer footer-horizontal footer-center bg-black text-primary-content p-10 s">
+  <aside>
+    <div>
+      <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10 hidden md:block lg:block' src={logo}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
+    </div>
+   <p className="font-bold">
+  Developed with ❤️ by: Mohammad Abed
+  <br />
+</p>
+<p className="font-semibold">
+  I deliver the best web experiences — fast, responsive, and reliable.
+</p>
+
+    <p>Copyright © {new Date().getFullYear()} - All right reserved</p>
+  </aside>
   <nav>
     <div className="grid grid-flow-col gap-4">
       <a>
@@ -47,9 +56,6 @@ const Footer = () => {
       </a>
     </div>
   </nav>
-  <aside>
-    <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
-  </aside>
 </footer>
         </div>
     );

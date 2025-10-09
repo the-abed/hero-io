@@ -3,11 +3,12 @@ import { useParams } from 'react-router';
 import useApps from '../Hooks/useApps';
 import RatingChart from '../Components/RatingChart';
 import AppDetailsCard from '../Components/AppDetailsCard';
+import LoaderSpinner from '../Components/LoaderSpinner';
 
 const AppDetails = () => {
     const {id} = useParams();
     const [apps,loading] = useApps();
-    if(loading)return <p>Loading...</p>
+    if(loading)return <LoaderSpinner></LoaderSpinner>
     const appDetails = apps.find(app => app.id === Number(id))
     const {description} = appDetails;
     return (

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { FaStar } from 'react-icons/fa6';
 import { PiDownloadSimpleBold } from 'react-icons/pi';
 import reviewPng from "../assets/review.png"
@@ -9,7 +9,8 @@ import { updateList } from '../utilities/localStorage';
 
 const AppDetailsCard = ({appDetails}) => {
     const { title, category,companyName,reviews
-, description,size, ratingAvg, image, downloads } = appDetails;
+,size, ratingAvg, image, downloads } = appDetails;
+const [install,setInstall] = useState(true)
 
  //   const handleAddToWishList = () => {
   //     const existingList = JSON.parse(localStorage.getItem('wishlist'))
@@ -24,6 +25,7 @@ const AppDetailsCard = ({appDetails}) => {
   //     localStorage.setItem('wishlist', JSON.stringify(updatedList))
   //   }
 const handleInstall = () => {
+    setInstall(false)
   const existingList = JSON.parse(localStorage.getItem('install')) || [];
   const alreadyInstalled = existingList.some(item => item.id === appDetails.id);
 
@@ -64,8 +66,10 @@ const handleInstall = () => {
                 </div>
                <div className='flex justify-center md:justify-start'>
                  <button
-                 onClick={handleInstall}
-                  className='btn bg-[#00D390] text-white'>Install Now ({size} MB)</button>
+             
+                 onClick={handleInstall} 
+                 disabled={!install}
+                  className='btn bg-[#00D390] text-white'> {install ?"Install Now" : "Installed" } ({size} MB)</button>
                </div>
             </div>
             <ToastContainer></ToastContainer>

@@ -11,7 +11,7 @@ const AppsCard = ({ app }) => {
     <div className="">
       <div className="card bg-base-100  shadow-sm hover:scale-110 ">
         <figure className="p-3 ">
-          <img className="rounded-md bg-[#D9D9D9]"
+          <img className="p-4 rounded-md bg-[#D9D9D9]"
             src={image}
             alt="Shoes"
           />
