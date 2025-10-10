@@ -9,7 +9,7 @@ const Footer = () => {
             <footer className="footer footer-horizontal footer-center bg-black text-primary-content p-10 s">
   <aside>
     <div>
-      <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-8 hidden md:block lg:block' src={logo}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
+      <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-8  md:block lg:block' src={logo}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
     </div>
    <p className="font-bold">
   Developed with ❤️ by: Mohammad Abed

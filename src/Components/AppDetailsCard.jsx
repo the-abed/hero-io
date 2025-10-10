@@ -5,8 +5,6 @@ import reviewPng from "../assets/review.png"
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
-import { updateList } from '../utilities/localStorage';
-
 const AppDetailsCard = ({appDetails}) => {
     const { title, category,companyName,reviews
 ,size, ratingAvg, image, downloads } = appDetails;
@@ -56,16 +54,16 @@ const handleInstall = () => {
                     </div>
                     <hr className='text-gray-300 my-5 w-full md:w-[1065px]' />
                     <div className='flex space-y-8 gap-4 md:gap-20 justify-center md:justify-start'>
-                    <div className='flex flex-col items-center  bg-green-100 px-4 rounded-md md:px-0 md:bg-transparent'><PiDownloadSimpleBold className="text-4xl md:text-5xl text-[#54CF68]" />
+                    <div className='flex flex-col items-center flex-wrap bg-green-100 px-4 rounded-md md:px-0 md:bg-transparent'><PiDownloadSimpleBold className="text-4xl md:text-5xl text-[#54CF68]" />
 
                     <p className='text-gray-500 text-sm'>Downloads</p>
                     <h2 className='font-bold md:text-3xl'>{downloads}M</h2>
                     </div>
-                    <div className='flex flex-col items-center  px-4 rounded-md bg-amber-100 md:px-0 md:bg-transparent'><FaStar className='text-4xl md:text-5xl text-[#FF8811]'></FaStar>
+                    <div className='flex flex-col items-center justify-center  px-4 rounded-md bg-amber-100 md:px-0 md:bg-transparent'><FaStar className='text-4xl md:text-5xl text-[#FF8811]'></FaStar>
                     <p className='text-gray-500 text-sm'>Average Ratings</p>
                     <h2 className='font-bold md:text-3xl'>{ratingAvg }M</h2>
                     </div>
-                    <div className='flex flex-col items-center px-4 rounded-md bg-cyan-100 md:px-0 md:bg-transparent h-fit max-h-30'>
+                    <div className='flex flex-col items-center justify-center px-4 rounded-md bg-cyan-100 md:px-0 md:bg-transparent h-fit max-h-30'>
                       <img className='w-[36px] h-[36px] md:w-12 md:h-12' src={reviewPng} alt="" />
                     <p className='text-sm text-gray-500 '>Total Reviews</p>
                     <h2 className='font-bold md:text-3xl'>{reviews} </h2>
