@@ -12,26 +12,26 @@ const router = createBrowserRouter([
   {
     path: "/",
     element: <Root></Root>,
-     errorElement: <ErrorPage></ErrorPage>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
-        {
-            index: true,
-            Component: Home
-        },
-        {
-            path: "/apps",
-            Component: Apps
-        },
-        {
-            path: "/installation",
-            Component: Installation
-        },
-        {
-          path: "/app-details/:id",
-          Component: AppDetails
-        }
-    ]
+      {
+        index: true,
+        Component: Home,
+      },
+      {
+        path: "/apps",
+        Component: Apps,
+      },
+      {
+        path: "/installation",
+        Component: Installation,
+      },
+      {
+        path: "/app-details/:id",
+        Component: AppDetails,
+      },
+    ],
   },
 ]);
 
-export default router;           
+export default router;

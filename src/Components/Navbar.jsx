@@ -8,7 +8,7 @@ import { MdInstallDesktop } from 'react-icons/md';
 
 const Navbar = () => {
     return (
-          <div className=" bg-base-100 shadow-sm ">
+          <div className=" bg-base-100 shadow-sm px-2">
  <div className='navbar max-w-[1400px] mx-auto px-0'>
      <div className="navbar-start">
     <div className="dropdown">
@@ -25,7 +25,7 @@ const Navbar = () => {
       <li><NavLink to="/installation"><MdInstallDesktop /> My Installation </NavLink></li>
       </ul>
     </div>
-    <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-10 hidden md:block lg:block' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
+    <a className=" text-xl md:text-2xl flex items-center gap-2 font-semibold"> <img className='h-8 md:h-10 md:block lg:block' src={logoPng}alt="" /><span className='bg-gradient-to-l from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent'>HERO IO</span></a>
   </div>
   <div className="navbar-center ">
       <ul className="menu menu-horizontal px-1 font-semibold hidden lg:flex">

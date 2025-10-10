@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import img from "../assets/demo-app (1).webp"
-import { loadInstalled } from '../utilities/localStorage';
 import { GoDownload } from "react-icons/go";
 import { FaStar } from 'react-icons/fa6';
+import Swal from 'sweetalert2';
 
 const Installation = () => {
     const [installed,setInstalled] = useState([])
@@ -31,6 +31,11 @@ const Installation = () => {
 
         setInstalled(updatedList)
         localStorage.setItem('install', JSON.stringify(updatedList))
+        Swal.fire({
+  title: "Uninstalled App Successfully!",
+  icon: "success",
+  draggable: true
+});
     }
 
     return (
@@ -62,7 +67,7 @@ const Installation = () => {
                 sortApps.map(app => 
                      <div className='my-5'>
                 
-                <div className='flex justify-between items-center  p-3 my-6 bg-white rounded-xl' >
+                <div className='flex  justify-between space-y-3 items-center  p-3 my-6 bg-white rounded-xl' >
                     <div className='flex gap-5'>
                         <img src={app.image} className=' h-20 rounded-lg bg-white' alt="" />
                         <div className='space-y-4'>
@@ -70,10 +75,10 @@ const Installation = () => {
                         <p className='flex gap-5'><span className='flex items-center gap-1 text-[#00D390] font-semibold '> <GoDownload></GoDownload> {app.downloads} </span> <span className='flex items-center gap-1 text-[#FF8811] font-semibold'><FaStar></FaStar> {app.ratingAvg} </span> <span className='text-gray-400'>{app.size} MB</span> </p>
                         </div>
                     </div>
-                    <div>
+                    <div className=''>
                        <button
                        onClick={()=>handleRemove(app.id)}
-                        className='btn bg-[#00D390] text-white'>Uninstall</button>
+                        className='btn  bg-[#00D390] text-white'>Uninstall</button>
                     </div>
                 </div>
              </div>
