@@ -13,9 +13,15 @@ const AppDetails = () => {
     const {description} = appDetails;
     return (
         <div className='max-w-[1400px] mx-auto my-8 space-y-10'>
+           
+           {/* App Details Card */}
           <AppDetailsCard key={appDetails.id} appDetails={appDetails}></AppDetailsCard>
+
+          {/* Rating Chart  */}
           <hr className='text-gray-300 my-10' />
            <RatingChart key={appDetails.downloads} appDetails={appDetails}></RatingChart>
+
+           {/* Description */}
           <div className='p-2 md:px-0 lg:px-0'>
             <h1 className='text-2xl font-semibold my-3'>Description</h1>
              <p className='text-gray-400 '>

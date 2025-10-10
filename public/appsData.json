@@ -258,7 +258,14 @@
     "size": 100,
     "reviews": 2500,
     "ratingAvg": 4.6,
-    "downloads": 15.9
+    "downloads": 15.9,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 280 }
+    ]
   },
   {
     "image": "https://cdn-icons-png.flaticon.com/512/3135/3135716.png",
@@ -270,7 +277,14 @@
     "size": 35,
     "reviews": 1500,
     "ratingAvg": 4.4,
-    "downloads": 6.8
+    "downloads": 6.8,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 260 }
+    ]
   },
   {
     "image": "https://cdn-icons-png.flaticon.com/512/3135/3135718.png",
@@ -282,7 +296,14 @@
     "size": 75,
     "reviews": 3200,
     "ratingAvg": 4.7,
-    "downloads": 21.4
+    "downloads": 21.4,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 220 }
+    ]
   },
   {
     "image": "https://i.ibb.co.com/7dpg3SMM/trainers.png",
@@ -294,7 +315,14 @@
     "size": 90,
     "reviews": 1400,
     "ratingAvg": 4.2,
-    "downloads": 4.6
+    "downloads": 4.6,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 390 },
+      { "name": "5 star", "count": 250 }
+    ]
   }
 
 

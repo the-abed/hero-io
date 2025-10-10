@@ -17,7 +17,7 @@ const AppError = ({ onGoBack }) => {
             className="btn bg-gradient-to-l from-[#9F62F2] to-[#632EE3] text-white px-10 hover:scale-110"
             onClick={onGoBack}
           >
-            Go Back
+            Show All Apps
           </button>
         </div>
       </div>
